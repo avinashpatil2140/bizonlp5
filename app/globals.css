@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  /* This replaces tailwind.config.js in version 4 */
+  --color-bizon-orange: #f97316;
+  --color-bizon-blue: #2563eb;
+  --color-bizon-dark: #111827;
+}
+
+:root {
+  background-color: white;
+  color: #111827;
+}
+
+body {
+  /* In v4, if @apply fails inside :root, use it inside the body tag */
+  @apply bg-white antialiased;
+}
